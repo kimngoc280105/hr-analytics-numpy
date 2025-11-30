@@ -1,0 +1,50 @@
+{
+  "feature_names": [
+    "city_development_index",
+    "gender_encoded",
+    "relevent_experience_encoded",
+    "enrolled_university_encoded",
+    "education_level_encoded",
+    "major_discipline_encoded",
+    "experience_encoded",
+    "company_size_encoded",
+    "company_type_encoded",
+    "last_new_job_encoded",
+    "training_hours",
+    "training_hours_log",
+    "cdi_category_encoded",
+    "experience_level_encoded"
+  ],
+  "feature_mean": [
+    0.8290889280354965,
+    0.9453904873752202,
+    0.2780713773080185,
+    1.54296339792523,
+    0.6880015658641613,
+    4.716578586807595,
+    12.935016637306713,
+    3.3651725712794414,
+    4.496835649507405,
+    1.7383049520454101,
+    62.161251386442224,
+    3.785080995645882,
+    1.8921511058915639,
+    1.202257454165851
+  ],
+  "feature_std": [
+    0.1230893832442139,
+    0.26683443513102456,
+    0.44804875452351156,
+    0.8018808467860581,
+    0.9973548721052543,
+    0.9552804140556618,
+    6.602871888574581,
+    1.7775986772567947,
+    1.2926761826733901,
+    1.9359709123088165,
+    50.19269856055722,
+    0.922687187246059,
+    1.2142110445709084,
+    0.819567327495865
+  ]
+}
