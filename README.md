@@ -1,3 +1,5 @@
+<<<<<<< HEAD
+
 # HR Analytics: Job Change Prediction for Data Scientists
 
 A comprehensive data science project analyzing factors influencing job change decisions among data science professionals, implemented using **pure NumPy** from scratch.
@@ -874,4 +876,8 @@ SOFTWARE.
 
 **Last Updated:** December 2024
 
-**Project Status:** Completed
+# **Project Status:** Completed
+
+# hr-analytics-numpy
+
+> > > > > > > 113d833dda85d92dc708f8fda8ba06125e47221f
